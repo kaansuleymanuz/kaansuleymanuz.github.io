@@ -1,11 +1,7 @@
-KSU Engineering Academy V2.1 — GitHub Pages güncellemesi
+KSU Engineering Academy V2.2 — Yalnızca dört bilgi arenası
 
-Yüklemeden önce mevcut deponuzu yedekleyin. ZIP içindeki games/ ve simulations/ klasörlerini ve simulations.html, technical.js, sitemap.xml, sw.js dosyalarını deponuzun köküne, aynı dizin yapısıyla yükleyin. Eski uygulama adresleri yönlendirme olarak korunmuştur. Mevcut simülasyon araçları silinmemelidir. Bu paket tam site yedeği değil, V2.0 paketine ve 4 Aralık site yedeğine dayalı güncellemedir; canlı sayfa okunamadığı için simulations.html içindeki sonraki değişiklikleri yüklemeden önce karşılaştırın.
+Oyunlar ana sayfasında Termo, Makine, Ray ve Kariyer Milyoner dışında uygulama kartı, günlük yarışma paneli, istatistik kutuları ve simülasyon tanıtımı yoktur. Arama ve iki dilli ders listeleri korunur. Dört oyunun dosyaları, 34.000 soru, oyun içi modlar, gelişim ve sınav araçları ile tüm simülasyonlar değişmemiştir (gelişim panelinden yalnızca kaldırılan iki oyun bağlantısı çıkarılmıştır).
 
-6 oyun: 4 milyoner (34.000 soru, değişmedi), Arıza Avcısı ve Formül Ustası. 15 yeni/taşınan simülasyon: 3 eski uygulama yeni klasöre taşındı, 12 yeni parametrik model eklendi. Yeni modeller grafik, CSV, yerel kayıt ve sıfırlama sunar. Türkçe içerik; ana kategori kartları iki dilli.
+GitHub yükleme: önce yedek alın. V2.1 zaten yüklüyse yalnızca V2.2 değişiklik paketi yeterlidir. Dosyaları aynı klasör yapısıyla yükleyin. GitHub ZIP yüklemesi eski dosyaları silmez. Bu nedenle games/ariza-avcisi.html ve games/formul-ustasi.html dosyalarını GitHub deponuzdan ayrıca silin. Diğer dosyaları silmeyin. Tam paket önceki V2.1 dosyalarını da içerir; tam site yedeği değildir.
 
-Model sınırlamaları her sayfada açıklanmıştır. ORC/soğutma entalpi tabanlıdır, özellik veri tabanı yoktur. 4E modelinde sistem düzeyinde maliyet ve çevre göstergeleri vardır; bileşen bazlı SPECO/LCA yoktur. TPMS ölçekleme modeli FEA değildir; tren hesabı gerçek işletme için değildir. Bağımsız akademik doğrulama yapılmamıştır.
-
-Kaynaklar (genel yöntem): ASHRAE Handbook Fundamentals, Chapter 1 Psychrometrics ve Chapter 4 Heat Transfer: https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx ; https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch04/f25_ch04_si.aspx . Psikrometri için Magnus yaklaşımı kullanılmıştır.
-
-Kontrol: 12 modelin varsayılan/tek parametre sınır değerleri sonlu; Chromium içinde 12 modelin sonuç, sıfırlama, grafik, kayıt ve 3 taşınan sayfanın açılması denendi. İki modelde CSV indirme denendi. 390 px mobil psikrometri ekranı taşmıyor. Tarayıcıda kaynaklar doğrudan yüklenmiş ve localStorage simüle edilmiştir; gerçek HTTP/HTTPS, yönlendirme, servis çalışanı ve kalıcı tarayıcı kaydı canlı ortamda doğrulanmamıştır. Mevcut 109 simülasyon bağlantısının tümü ve dört oyunun soru/motor/HTML dosyaları korunmuştur.
+Canlı sitede yayın yapılmamıştır. Yapısal ve JavaScript sözdizimi kontrolleri yapılmıştır; canlı tarayıcı ve servis çalışanı testi yapılmamıştır.
