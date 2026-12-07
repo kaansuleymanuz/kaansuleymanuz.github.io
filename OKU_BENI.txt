@@ -1,25 +1,11 @@
-KSU ENGINEERING ACADEMY V1.0
-============================
+KSU Engineering Academy V2.1 — GitHub Pages güncellemesi
 
-Kaan Süleyman UZ – Mühendislik Eğitim ve Oyun Merkezi
-34.000 soru kaydı / 37 ders kategorisi / 4 oyun
+Yüklemeden önce mevcut deponuzu yedekleyin. ZIP içindeki games/ ve simulations/ klasörlerini ve simulations.html, technical.js, sitemap.xml, sw.js dosyalarını deponuzun köküne, aynı dizin yapısıyla yükleyin. Eski uygulama adresleri yönlendirme olarak korunmuştur. Mevcut simülasyon araçları silinmemelidir. Bu paket tam site yedeği değil, V2.0 paketine ve 4 Aralık site yedeğine dayalı güncellemedir; canlı sayfa okunamadığı için simulations.html içindeki sonraki değişiklikleri yüklemeden önce karşılaştırın.
 
-KURULUM
-1. Mevcut GitHub deponuzu yedekleyin.
-2. ZIP dosyasını çıkartın. games klasörünü ve sw.js, sitemap.xml dosyalarını mevcut sitenin köküne yükleyin. Paket ayrıca önceki technical.js dosyasını içerir; sitenizde daha yeni sürüm varsa onu koruyun (oyun sayfaları technical.js olmadan da çalışır).
-3. GitHub Pages yayınından sonra games/index.html adresini açın. Oyunların eski bağlantıları değişmez.
-4. Önbellek nedeniyle eski sayfa görünüyorsa sayfayı yenileyin veya site verilerinde yalnızca önbelleği temizleyin; yerel depolamayı temizlemek geçmişi silebilir.
-5. Yerelde tüm games klasörüyle index.html açılabilir. Tarayıcıların file:// depolama davranışı farklı olabilir; ortak panel için HTTPS üzerinden kullanım önerilir.
+6 oyun: 4 milyoner (34.000 soru, değişmedi), Arıza Avcısı ve Formül Ustası. 15 yeni/taşınan simülasyon: 3 eski uygulama yeni klasöre taşındı, 12 yeni parametrik model eklendi. Yeni modeller grafik, CSV, yerel kayıt ve sıfırlama sunar. Türkçe içerik; ana kategori kartları iki dilli.
 
-ÖZELLİKLER
-- Kompakt, aranabilir, Türkçe/İngilizce akademi sayfası ve ders bağlantıları
-- Termo V5.0: 18.000 soru, sınav, antrenman, görsel (900 veri şeması), sayısal, zor sorular, yanlışlar, favoriler
-- Tüm oyunlarda konu filtresi, günlük 10 soru, hayatta kalma (3 yanlış), favoriler, yerel soru bildirme
-- Ortak ilerleme, 7 günlük grafik, rozetler ve son oturumlar; yedek dışa/içe aktarma
-- Sınav oluşturucu: çizime bağlı olmayan sorular, yazdır / PDF, ayrı TXT cevap anahtarı
-- Soru bankaları HTML'den ayrılmıştır; her oyun açıldığında sadece o oyunun bankası yüklenir.
+Model sınırlamaları her sayfada açıklanmıştır. ORC/soğutma entalpi tabanlıdır, özellik veri tabanı yoktur. 4E modelinde sistem düzeyinde maliyet ve çevre göstergeleri vardır; bileşen bazlı SPECO/LCA yoktur. TPMS ölçekleme modeli FEA değildir; tren hesabı gerçek işletme için değildir. Bağımsız akademik doğrulama yapılmamıştır.
 
-SINIRLAMALAR
-Akademik doğrulama yapılmamıştır. Soru aileleri yaklaşık olarak belirlenir; sınırlı konu havuzunda varyasyonlar tekrar edebilir. Tüm soru kimlikleri korunmuştur. Termo'nun 900 kaydında orijinal soru metni ayrıca saklanarak veri şeması eklenmiştir. Yapısal denetim özeti CSV dosyasındadır.
-İlerleme paneli yeni sürümden itibaren alınan cevapları toplar. Önceki ayrı oyun kayıtları korunur; eski Termo rekorları aktarılmaya çalışılır. Merkezi kullanıcı hesabı, sınıf yönetimi ve gerçek ortak liderlik tablosu yoktur. Soru bildirimleri yalnızca yerelde saklanır ve dışarı aktarılabilir. İngilizce akademi ana sayfası ve paneli desteklenir; oyun arayüzleri ve soru bankaları mevcut dillerindedir.
-Tarayıcı testleri yerel sayfa içeriği ve taklit edilmiş ortak depolama ile yapılmıştır. Canlı HTTP/HTTPS dağıtımı, gerçek kalıcı depolama, ses çıkışı, service worker ve dinamik ağ yükleme uçtan uca doğrulanmadı.
+Kaynaklar (genel yöntem): ASHRAE Handbook Fundamentals, Chapter 1 Psychrometrics ve Chapter 4 Heat Transfer: https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch01/F25_Ch01_si.aspx ; https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch04/f25_ch04_si.aspx . Psikrometri için Magnus yaklaşımı kullanılmıştır.
+
+Kontrol: 12 modelin varsayılan/tek parametre sınır değerleri sonlu; Chromium içinde 12 modelin sonuç, sıfırlama, grafik, kayıt ve 3 taşınan sayfanın açılması denendi. İki modelde CSV indirme denendi. 390 px mobil psikrometri ekranı taşmıyor. Tarayıcıda kaynaklar doğrudan yüklenmiş ve localStorage simüle edilmiştir; gerçek HTTP/HTTPS, yönlendirme, servis çalışanı ve kalıcı tarayıcı kaydı canlı ortamda doğrulanmamıştır. Mevcut 109 simülasyon bağlantısının tümü ve dört oyunun soru/motor/HTML dosyaları korunmuştur.
