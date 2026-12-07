@@ -1,0 +1,21 @@
+{
+  "full_pages": 52,
+  "search_entries": 325,
+  "course_links": 37,
+  "scholarly_records": 3,
+  "optimized_images": 35,
+  "original_bytes": 107269677,
+  "optimized_bytes": 61914134,
+  "local_references_checked": 1110,
+  "missing_local_references": [],
+  "browser_test": "Chromium (direct content injection): Turkish ASCII search, PV query, English switching, and course links passed. HTTP navigation and service-worker lifecycle blocked by environment. No live-site test.",
+  "questions_and_engines_unchanged": true,
+  "lossless_pixel_checks": 35,
+  "limitations": [
+    "4 Aralık 2026 site yedeği ve V2.2 paketi esas alınmıştır; canlı siteye erişilemedi.",
+    "Google Scholar makale indeksleme doğrulaması yapılmadı; yayın listesine mevcut bibliyografik verilerle ScholarlyArticle JSON-LD eklendi.",
+    "Mevcut iki dilli sayfalar korunmuştur; Türkçe oyun/simülasyon içerikleri çevrilmedi.",
+    "Merkezi ziyaretçi analitiği yoktur: isteğe bağlı, yalnızca tarayıcıda saklanan sayfa açılış sayımı.",
+    "Dış bağlantılar, WCAG uygunluğu, Lighthouse performansı ve gerçek service worker çevrimdışı çalışması doğrulanmadı."
+  ]
+}

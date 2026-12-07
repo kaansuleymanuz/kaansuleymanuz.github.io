@@ -1,0 +1,7 @@
+KSU ENGINEERING ACADEMY — TEKNİK ALTYAPI GÜNCELLEMESİ V2.3
+
+Yükleme: V2.2 sürümünün kurulu olduğu GitHub Pages deposuna ZIP içindeki dosyaları aynı klasör yollarıyla yükleyin. Önce deponuzu yedekleyin. Eğer V2.2 kurulu değilse önce V2.2 paketini uygulayın. ZIP dosyasının kendisini yüklemek yerine içeriğini çıkartın. Mevcut PNG görselleri silmeyin; orijinal adresleri korunmuştur.
+
+Kapsam: SEO/canonical/OG, Schema.org, iki dilli arama dizini, erişilebilirlik odak görünürlüğü ve içeriğe geçiş, PWA manifesti ve yeni cache yönetimi, kayıpsız WebP ders notu görselleri, isteğe bağlı yerel kullanım sayacı. Dört bilgi arenası, soru bankaları ve simülasyon motorları değişmedi.
+
+Dikkat: Yama 4 Aralık tarihli site yedeği ile V2.2 paketine dayanır. Sonradan canlı sitede değiştirdiğiniz HTML dosyaları varsa üstüne yazmadan önce birleştirin. Canlı yayın, Scholar dizinleme, dış bağlantılar, tam erişilebilirlik ve service worker çalışma testi yapılamadı. Yerel sayaç ziyaretçi analitiği servisi değildir; sayım varsayılan olarak kapalıdır.
